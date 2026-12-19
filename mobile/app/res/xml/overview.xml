@@ -1,0 +1,4 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="220dp" android:minHeight="72dp" android:minResizeWidth="165dp"
+    android:initialLayout="@layout/ritm_today" android:updatePeriodMillis="1800000"
+    android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen" />

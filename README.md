@@ -1,3 +1,11 @@
+# Ритм для Android · 3.2.0
+
+[Приложение и сборка](mobile/README.md) · [Методы оценки](docs/RITM-32-RELEASE.md) · [Локальное обучение](mobile/research/README.md)
+
+Исходники приложения находятся в `mobile/`. Исходная документация NOOP сохранена ниже.
+
+---
+
 <p align="center">
   <img src="docs/assets/banner.svg" alt="NOOP — an offline WHOOP companion" width="860">
 </p>
